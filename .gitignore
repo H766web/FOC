@@ -1,0 +1,28 @@
+# 未下载完成的文件
+*.downloading
+
+# 安装包
+*.exe
+*.msi
+*.iso
+*.pack
+
+# 编译产物与缓存
+*.o
+*.d
+*.crf
+*.axf
+*.dep
+*.map
+*.lst
+__pycache__/
+*.pyc
+Objects/
+Listings/
+
+# 编辑器 / 系统
+.idea/
+.vscode/
+*.uvguix.*
+.DS_Store
+Thumbs.db

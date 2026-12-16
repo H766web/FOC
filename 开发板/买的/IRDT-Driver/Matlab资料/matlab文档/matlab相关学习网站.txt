@@ -1,0 +1,10 @@
+！！！最重要！！！
+https://ww2.mathworks.cn/help/
+
+https://ww2.mathworks.cn/help/sps/ref/pmsmfieldorientedcontrol.html
+
+搜索 MATLAB 和 Simulink 视频 - MATLAB & Simulink
+
+MATLAB/Simulink&&STM32CubeMX&&Keil工具链完成基于模型的设计开发（一）_stm32 mbd开发-CSDN博客
+
+MBD基于模型机器人开发方法介绍和案例分享

@@ -95,7 +95,7 @@
 5. **编译产物与缓存**：`.o`、`.d`、`.crf`、`.axf`、`.dep`、`.map`、`.lst`、`Objects/`、`Listings/` 等。
 6. **单个大于 20 MB 的非压缩资料**：4 个较大 PDF（如 `rm0440-stm32g4-series-reference-mauanl.pdf`、DMG474 开发指南/教程、`基于模型的设计_MCU篇.pdf`）和 JF 套件正/背面图片（`.jpg`）。需要时可单独补充。
 
-> 立创 LC 开发板资料中超过 100 MB 的 3 个文件（`天空星视频教程资料.7z` 1.64 GB、`Keil.STM32F4xx_DFP.2.17.1.pack` 276 MB、`STM32CubeProgrammer.zip` 204 MB）已放到 [GitHub Releases](https://github.com/H766web/FOC/releases)。
+> 立创 LC 开发板资料中超过 100 MB 的 3 个文件（`SkyStar_STM32F407_video_tutorials.7z`（原文件名 `天空星视频教程资料.7z`）1.64 GB、`Keil.STM32F4xx_DFP.2.17.1.pack` 276 MB、`STM32CubeProgrammer.zip` 204 MB）已放到 [GitHub Releases](https://github.com/H766web/FOC/releases)。
 >
 > 原目录 `D:\FOC电磁编码器` 中仍保留全部文件。其余未上传的大文件可按需放到 GitHub Releases（单个附件最大 2 GB）或网盘，并在 README 中补充链接。不建议直接把 >100 MB 文件提交到普通 Git 仓库；也不建议为此使用 Git LFS（免费额度通常不足以容纳这些资料）。
 

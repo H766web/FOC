@@ -8,12 +8,14 @@
 
 ## 内容概览
 
-| 目录 | 主要内容 |
-| --- | --- |
-| `编码器/` | MT6701、MT6826S、MT6835 磁编码器资料与例程；INMO MT6701 磁编板 PCB/原理图；M0G3507 二维云台控制例程 |
-| `电机/` | 达妙 DaMiao 驱动器入口文档与产品选型手册；BMS 电机控制器上位机（DieBieMS-Tool）源码 |
-| `开发板/` | FOC HFI STM32G431、FOC 无感 STM32F405、IRDT-Driver 等开发板资料；JF 探索者电机开发套件、立创梁山派·天空星 STM32F407 开发工具 |
-| `STM32F407VGT6.pdf` | STM32F407VGT6 微控制器数据手册 |
+本仓库按 **编码器 → 开发板 → 电机** 的顺序整理，建议按以下顺序阅读。
+
+| 顺序 | 目录 | 主要内容 |
+| --- | --- | --- |
+| 1 | `编码器/` | MT6701、MT6826S、MT6835 磁编码器资料与例程；INMO MT6701 磁编板 PCB/原理图；M0G3507 二维云台控制例程 |
+| 2 | `开发板/` | FOC HFI STM32G431、FOC 无感 STM32F405、IRDT-Driver 等开发板资料；JF 探索者电机开发套件、立创梁山派·天空星 STM32F407 开发工具 |
+| 3 | `电机/` | 达妙 DaMiao 驱动器入口文档与产品选型手册；BMS 电机控制器上位机（DieBieMS-Tool）源码 |
+| 其他 | `STM32F407VGT6.pdf` | STM32F407VGT6 微控制器数据手册 |
 
 - 收录规模：约 1160 个文件、约 775 MB。
 - 代码、手册、原理图、PDF、图片等都按原目录层级保留。
@@ -21,22 +23,37 @@
 
 ## 主要工程与打开方式
 
+以下按 **编码器 → 开发板 → 电机** 的顺序列出。
+
+### 1. 编码器
+
 | 内容 | 位置 | 打开/使用方式 |
 | --- | --- | --- |
 | MT6835 SPI 磁编码器（STM32F407） | `编码器/MT6835/MT6835GT_SPI_CUBE_STM32F407_C/MT6835GT_SPI_CUBE_STM32F407_C/` | Keil MDK 打开 `MDK-ARM/STM32F407_MT6835.uvprojx`；STM32CubeMX 打开 `STM32F407_MT68XXSPI4.ioc` |
-| DieBieMS 上位机（Qt） | `电机/BMS  电机控制器上位机调试工具源码/w75.BMS/DieBieMS-Tool-master/` | Qt Creator 打开 `DieBieMSTool.pro` |
+| MT6826S（STM32F407） | `编码器/MT6826S/` | 解压 `MT6826S_SPI_CUBE_STM32F407_C.rar`，附中文数据手册 |
+| MT6701 例程 | `编码器/mt6701/` | 解压各例程 `.zip`；含 MT6701 数据手册与万能板原理图 |
+| M0G3507 二维云台 | `编码器/M0G3507控制例程云台控制/` | 含产品手册、烧录固件 `.hex`、控制参考代码；源码见 `5-TI M0G3507控制例程/LQ_MSPM0G3507_foc.zip` |
+
+### 2. 开发板
+
+| 内容 | 位置 | 打开/使用方式 |
+| --- | --- | --- |
 | SguanFOC 高性能电机控制 | `开发板/买的/IRDT-Driver/iRDT_Driver软件/软件示例工程/《SguanFOC高性能电机控制》专属文件夹/` | 解压 `iRDT_Driver_SguanFOC_2026-09-12.zip`（另有 2026-08-26 旧版 `.rar`）；先阅读 `!!!注意事项!!!.txt` |
 | IRDT Driver OS 基础工程 / CANopen | 同上目录 | 解压 `iRDT_Driver_OS_Base_V1.2.0.rar`、`iRDT_Driver_OS_CANopen_V1.2.0.rar` |
 | FOC HFI STM32G431 | `开发板/买的/FOC HFI stm32g431（标准无感+上位机）/` | 解压 `FOC HFI stm32g431.zip` |
 | FOC 无感 STM32F405RGT6 + 上位机 | `开发板/买的/FOC无感 STM32F405RGT6+上位机/` | 解压 `FOC资料_无感.zip`、`F405_FOC_Encoder_3505_AS5047.zip` 等；配合 `Fierce_FOC_Driver调试教程.docx` 使用 |
-| MT6826S（STM32F407） | `编码器/MT6826S/` | 解压 `MT6826S_SPI_CUBE_STM32F407_C.rar`，附中文数据手册 |
-| MT6701 例程 | `编码器/mt6701/` | 解压各例程 `.zip`；含 MT6701 数据手册与万能板原理图 |
-| M0G3507 二维云台 | `编码器/M0G3507控制例程云台控制/` | 含产品手册、烧录固件 `.hex`、控制参考代码；源码见 `5-TI M0G3507控制例程/LQ_MSPM0G3507_foc.zip` |
 | JF 探索者开发套件例程 | `开发板/开源/JF-探索者电机开发套件/` | 解压 `JF-探索者开发套件配套例程/JF_TSZ_DRIVER_ABZ.rar`；原理图和关键芯片手册已解压 |
 | IRDT + MT6701（STM32G474） | `开发板/买的/IRDT-Driver/iRDT_Driver硬件/mt6701/` | 解压 `iRDT_MT6701_STM32G474_SPI_I2C.rar` |
 | 正点原子 DMG474 参考资料 | `开发板/买的/IRDT-Driver/iRDT_Driver软件/第三方参考代码/正点原子DMG474 电机开发板资料-《仅供参考》/` | 保留了大量 PDF/教程/部分资料包；其中 802 MB 的 `4，程序源码.zip` 超过 GitHub 单文件限制，未纳入 |
 | FOC 建模与仿真（Simulink） | `开发板/买的/IRDT-Driver/Matlab资料/simulink2021a参考模型-仅供学习/`、`.../simulink2023b参考模型-仅供学习/` | 使用对应版本 MATLAB/Simulink 打开 `.slx`；参数脚本 `foc_para.m` |
 | CANopen | `开发板/买的/IRDT-Driver/CANopen资料/` | 含 CANopen 标准文件、应用实例与参考代码 |
+
+### 3. 电机
+
+| 内容 | 位置 | 打开/使用方式 |
+| --- | --- | --- |
+| DieBieMS 上位机（Qt） | `电机/BMS  电机控制器上位机调试工具源码/w75.BMS/DieBieMS-Tool-master/` | Qt Creator 打开 `DieBieMSTool.pro` |
+| 达妙 DaMiao 驱动器资料 | `电机/DaMiao驱动器/` | 先看 `README.md`；含产品选型手册和各模块文档入口，SDK/例程链接见 README |
 
 > 部分工程是厂商或第三方原始发布包，解压后的构建环境以各包内 README/说明为准。
 

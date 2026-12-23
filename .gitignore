@@ -7,6 +7,10 @@
 *.iso
 *.pack
 
+# LC 开发板大文件（放在 GitHub Releases，不进入 Git）
+天空星视频教程资料.7z
+STM32CubeProgrammer.zip
+
 # 编译产物与缓存
 *.o
 *.d
